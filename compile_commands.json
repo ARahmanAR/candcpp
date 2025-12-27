@@ -1,0 +1,8 @@
+
+[
+  {
+    "directory": "/home/user/candcpp",
+    "command": "/nix/store/j6wz6qz3vl8d32c56bs4x2cv6q93bdn3-clang-wrapper-16.0.6/bin/clang -c /home/user/candcpp/C/basics/hello.c -o /home/user/candcpp/C/basics/hello.o",
+    "file": "/home/user/candcpp/C/basics/hello.c"
+  }
+]
